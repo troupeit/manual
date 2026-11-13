@@ -38,7 +38,7 @@ Upload images or video for projection.
 
 ## Audio Analysis
 
-TroupeIT automatically analyzes every uploaded audio file immediately after upload. We run **20+ checks** covering playback quality (levels, silence, dynamics, clipping, stereo utilization) and encoding authenticity (detecting upscaled, mislabeled, or fake hi-res files).
+TroupeIT automatically analyzes every uploaded audio file immediately after upload. We run **20+ checks** covering playback quality (levels, silence, dynamics, clipping, stereo utilization) and encoding authenticity (detecting upscaled, mislabeled, or hi-res mismatch files).
 
 If something looks wrong, you'll see warning badges in the file manager, act editor, and show download page. This is a unique feature for show management software — we help you catch problems before show day.
 
@@ -60,7 +60,7 @@ These feed into an **audio quality score** (0–100) indicating how well the fil
 
 ### Authenticity checks (summary)
 
-We also verify that files are honestly encoded — for example, catching a "320 kbps" MP3 that was upscaled from a lower-quality source, lossy audio inside a FLAC container, or fake hi-res files with no high-frequency content. Files receive an **Authentic**, **Suspect**, or **Upscaled / Fake** verdict.
+We also verify that files are honestly encoded — for example, catching a "320 kbps" MP3 that was upscaled from a lower-quality source, lossy audio inside a FLAC container, or hi-res files with no high-frequency content. Files receive an **Authentic**, **Suspect**, or **Quality mismatch** verdict.
 
 See the complete reference for all 12 warning types, thresholds, and troubleshooting: **[Audio Checks Reference](../reference/audio-checks.md)**.
 

@@ -38,13 +38,17 @@ On **phones and small tablets**, **activity** moves below **Your Acts** so the m
 
 The **events** panel lets you filter by **All companies** or a single company. You’ll see **upcoming** and **prior** events in separate sections, with pagination when there are many.
 
+Above the lists, **Next up** names the next event that is still happening, with its date and how soon it is. Cancelled events stay in the lists with a red **CANCELLED** badge, and **Next up** skips them.
+
+Producers can edit an event from its card (pencil) or delete it (trash). Editing is where you [mark an event cancelled or put it back on](/docs/events/event-settings#cancelling-an-event).
+
 ## Your Acts
 
 Lists acts you own, with **Create act**, pagination, and links into each act.
 
 ## Activity
 
-Shows recent actions across your memberships (company-scoped where it applies).
+Shows recent actions across your memberships (company-scoped where it applies). When someone cancels or uncancels an event, that line appears in the feed right away: they **have cancelled** or **have uncancelled** the event.
 
 ## Chat
 

@@ -8,7 +8,7 @@ Each event can have multiple shows (for different days, stages, or venues).
 
 ## Create a Show
 
-1. From the event page, click **Add Show**
+1. From the event page, click **New Show**
 2. Enter show details:
    - **Title**: Show name
    - **Venue**: Location name
@@ -27,3 +27,12 @@ Create separate shows for:
 - Matinee and evening performances
 
 Each show has its own cue sheet, schedule, and live view.
+
+## Editing a show
+
+Stage managers and producers can change a show after it exists:
+
+- Click the pencil beside the show title to rename it in place, then save
+- Click the **Call time**, **Doors**, or **Show** time tile to open the show editor
+
+Performers and tech crew can read those times on the event page.

@@ -39,5 +39,6 @@ Paid subscription plans include priority support with faster response times.
 Before contacting support, check:
 
 - This documentation for how-to guides
+- [TroupeIT Status](https://status.troupeit.com/) for current outages (also linked as **Status** in the site footer)
 - The FAQ section (coming soon)
 - Known issues and workarounds

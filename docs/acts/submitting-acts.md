@@ -8,17 +8,20 @@ Submit your acts to events where you'd like to perform.
 
 ## How to Submit
 
-1. Go to your act's page or the Acts section of your Dashboard
-2. Click **Submit to Show**
-3. You'll see a list of events accepting submissions
-4. Click on an event to submit your act
+1. Open the act, or find it in your company's **Acts** list (including search results)
+2. Click **Submit to Event** on the act, or **Submit** on the acts list
+3. You'll see events that are accepting submissions
+4. Click an event to submit your act
 5. Your act appears in the event's submission list
+
+A cancelled event can appear in that list, and it cannot be chosen. The row says **This event is cancelled.**
 
 ## Submission Requirements
 
 - You can only submit to events in companies where you're a member
 - The event must be accepting submissions
 - The deadline must not have passed
+- The event must still be on
 - Each act can only be submitted once per event (but can appear in multiple shows within that event)
 
 ## What Happens After Submission

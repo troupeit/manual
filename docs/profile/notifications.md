@@ -23,6 +23,8 @@ Options include:
 - Enable/disable SMS alerts
 - Set quiet hours to avoid notifications during sleep
 
+Pre-show texts for a show are held while its event is [cancelled](/docs/events/event-settings#cancelling-an-event). After a producer puts the event back on, texts can still go out for shows that have not already been notified.
+
 ## Theme Preference
 
 Choose your preferred visual theme:

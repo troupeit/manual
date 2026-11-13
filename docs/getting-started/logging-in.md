@@ -11,7 +11,11 @@ sidebar_position: 2
 3. Enter your email address and password
 4. Click **Sign In**
 
-If you have [two-factor authentication](./two-factor-authentication) enabled, you'll be prompted for your authentication code after entering your password.
+If you have [two-factor authentication](./two-factor-authentication) enabled, the next step depends on what you set up:
+
+- **Passkey and an authenticator app**: TroupeIT asks for the passkey, and the 6-digit code field stays on the page. If you cancel the passkey prompt, enter the code. **Use passkey instead** starts the passkey prompt again.
+- **Authenticator app only**: Enter the 6-digit code.
+- **Passkey only**: Use the passkey or security key. If you cancel that prompt, you return to the sign-in page and can sign in again.
 
 ## Forgot Password?
 

@@ -19,7 +19,8 @@ Live View is TroupeIT's real-time show management interface. It allows your enti
 | **Auto-Scroll** | View automatically follows the current cue |
 | **Cue Timer** | Track elapsed time for the current item |
 | **Column Filters** | Show/hide columns based on your role |
-| **Act Notes** | Add personal notes to any item |
+| **Act Notes** | Personal notes on a cue, visible only to you. Any company member, including performers, can write them. Notes the whole company can see need tech crew or higher |
+| **Sound** | Playback controls, with the audio filename shown and linked so you can download that file |
 | **Chat** | Communicate with your team in real-time (Alt+M shortcut) |
 
 ## View Modes

@@ -17,7 +17,7 @@ Everything in TroupeIT flows from this hierarchy. Understanding it will help you
 After you sign in, most day-to-day work starts on the **Dashboard** (`/dashboard`). A few UI pieces show up everywhere:
 
 - **Top bar**: **Explore**; shortcuts to **Create Act** and **Create Event** (when you have a company); connection status; and your **avatar menu** (edit profile, **Your Files**, billing history if you have subscription billing on file, theme toggle, log out). On small screens you also get **Your Files** and the create buttons in the collapsible menu.
-- **Footer**: Links to **Support**, this **manual** (docs site), policies, blog, and other public pages.
+- **Footer**: Links to **Support**, this **manual** (docs site), policies, blog, **Status** ([status.troupeit.com](https://status.troupeit.com/)), and other public pages. **Manual**, **Blog**, and **Status** open in a new window.
 - **Dashboard**: Profile and **Companies** on the left (on large screens), **Upcoming** / **Prior** events and **Your Acts** on the right; **Activity** on the left on desktop or below acts on mobile. Use **Take a Tour** for a quick guided walkthrough when you have companies.
 - **Chat**: On the dashboard, open the **chat** control (speech-bubble icon) to see channels for your troupes, events, and shows, and to start direct messages.
 - **Per company** (in the Companies list, for stage managers and above): quick **Files**, **Acts**, **Invite** (producers), and **settings** for that company.

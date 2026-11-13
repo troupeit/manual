@@ -35,4 +35,8 @@ Use biometric authentication (Touch ID, Face ID, Windows Hello) or a hardware se
 
 ## Using Multiple Methods
 
-You can have multiple passkeys registered and can use either TOTP or passkeys for authentication. If you have both enabled, you'll be able to choose which method to use when logging in.
+You can register more than one passkey, and you can use an authenticator app, a passkey, or both.
+
+If both are on, sign-in offers the passkey and the 6-digit code together. Cancelling the passkey prompt leaves the code field ready. **Use passkey instead** starts the passkey prompt again. If you have a passkey and no authenticator app, cancelling the passkey prompt returns you to the sign-in page.
+
+If you use an authenticator app and have not added a passkey, TroupeIT may show **Add a passkey for faster sign-in**. You can dismiss it. It can come back after about a month. The link opens **Settings** → **MFA**.

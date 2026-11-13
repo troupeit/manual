@@ -77,11 +77,11 @@ Authenticity analysis runs by default on every audio upload. It uses ffprobe for
 
 | Verdict | Label in UI | Meaning |
 |---------|-------------|---------|
-| `genuine` | **Authentic** | No upscaling or fake encoding detected |
+| `genuine` | **Authentic** | No upscaling or quality mismatch detected |
 | `suspect` | **Suspect** | Some segments could not be verified; review recommended |
-| `fake` | **Upscaled / Fake** | Likely upscaled, re-encoded, or misrepresented |
+| `fake` | **Quality mismatch** | Declared quality does not match the actual audio content |
 
-The verdict is accompanied by a **confidence** score (0–100%) based on how many analysis segments voted “fake.”
+The verdict is accompanied by a **confidence** score (0–100%) based on how many analysis segments flagged a quality mismatch.
 
 ### Warning types
 
@@ -90,9 +90,9 @@ The verdict is accompanied by a **confidence** score (0–100%) based on how man
 | `spectral_cutoff_mismatch` | **Spectral Cutoff** | Measured high-frequency cutoff is lower than expected for the declared bitrate/format |
 | `bitrate_bandwidth_mismatch` | **Bitrate Mismatch** | Declared bitrate exceeds what the measured audio bandwidth supports |
 | `overencoded_low_source` | **Low Source Upscaled** | File appears re-encoded from a lower-quality source (stream bitrate exceeds inferred source by >32 kbps) |
-| `fake_hires_upsample` | **Fake Hi-Res** | Sample rate ≥ 88.2 kHz but effective bandwidth ≤ 24 kHz |
+| `fake_hires_upsample` | **Hi-Res mismatch** | Sample rate ≥ 88.2 kHz but effective bandwidth ≤ 24 kHz |
 | `lossy_in_lossless_container` | **Lossy in Lossless** | Lossy spectral signature inside a lossless container (FLAC, WAV, etc.) |
-| `fake_dsd` | **Fake DSD** | DSD file (`.dsf`, `.dff`) lacks expected ultrasonic noise-shaping signature |
+| `fake_dsd` | **DSD mismatch** | DSD file (`.dsf`, `.dff`) lacks expected ultrasonic noise-shaping signature |
 
 ### How authenticity analysis works
 
@@ -100,7 +100,7 @@ The verdict is accompanied by a **confidence** score (0–100%) based on how man
 2. **Format classification** — file is categorized as lossy, lossless, hi-res (≥ 88.2 kHz), or DSD
 3. **Segmentation** — for files longer than 60 seconds, up to 5 segments (~30 s each) are extracted from the middle and end of the file
 4. **Spectral analysis** — each segment’s frequency cutoff is measured by scanning band energy (5 bands for standard audio; additional bands for hi-res)
-5. **Segment voting** — per-segment results are aggregated; strict majority “fake” votes produce a `fake` verdict
+5. **Segment voting** — per-segment results are aggregated; strict majority of mismatched segments produce a **Quality mismatch** verdict (stored internally as `fake`)
 6. **Format-specific validators** (when applicable):
    - **Lossless containers** — HF/mid energy ratio heuristic to detect lossy content
    - **DSD files** — ultrasonic band signature check for genuine DSD-to-PCM conversion

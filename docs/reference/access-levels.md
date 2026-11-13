@@ -10,10 +10,10 @@ Complete reference for what each role can do in TroupeIT.
 
 | Level | Role | Can Do |
 |-------|------|--------|
-| 8 | Producer | Everything: create events, edit shows, manage members, billing, edit any act in company |
+| 8 | Producer | Everything: create and cancel events, edit shows, manage members, billing, edit any act in company |
 | 4 | Stage Manager | Manage shows: edit cue lists, advance cues in live view, manage submissions |
 | 2 | Tech Crew | View show details, participate in live view, add notes |
-| 0 | Performer | Create own acts, submit to shows, view schedules |
+| 0 | Performer | Create own acts, submit to events, view schedules and the submission list, write personal Live View notes |
 
 ## Detailed Permissions by Role
 
@@ -28,12 +28,14 @@ Complete reference for what each role can do in TroupeIT.
 
 - Create and edit their own acts
 - Submit acts to events accepting submissions
-- View submission status
+- View the event's submitted-acts list (read-only)
+- Write personal notes on cues in Live View (visible only to them)
 
 ### Tech Crew (Level 2+)
 
 - View technical details in cue sheets
 - Access backstage information
+- Add company-visible notes on cues in Live View
 
 ### Stage Managers (Level 4+)
 
@@ -46,6 +48,7 @@ Complete reference for what each role can do in TroupeIT.
 ### Producers (Level 8)
 
 - Create and delete events
+- Cancel an event, and put a cancelled event back on
 - Create and delete shows
 - Invite and remove members
 - Change member access levels
