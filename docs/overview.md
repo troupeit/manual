@@ -113,7 +113,7 @@ Here's how a typical workflow looks:
 4. **Review submissions** and approve the ones you want
 5. **Create Shows** for each performance (one per stage per day)
 6. **Add acts and notes** to build each show's schedule
-7. **Run the show** using TroupeIT's live view to track your progress
+7. **Mark the show ready** when the schedule is set, then **run the show** in Live View. QLab can advance the current cue with OSC remote control
 
 ## Practical Example
 

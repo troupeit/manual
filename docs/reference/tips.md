@@ -14,7 +14,9 @@ Best practices for using TroupeIT effectively.
 
 3. **Build the schedule**: Create your show schedule and share it with performers
 
-4. **Test the flow**: Review the cue sheet for timing and transitions
+4. **Mark the show ready**: When the cue list is set, a producer marks the show ready so the rest of the producers hear about it. See [Creating shows](../shows/creating-shows#marking-a-show-ready)
+
+5. **Test the flow**: Review the cue sheet for timing and transitions. If QLab will call the show, fire a cue against [OSC remote control](../running-a-show/osc-remote-control) before doors
 
 ## Day of Show
 

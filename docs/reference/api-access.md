@@ -30,6 +30,7 @@ The API allows you to:
 - List events and shows
 - Get show details and cue lists
 - Track current cue position
+- Issue or revoke a show's [OSC remote-control token](../running-a-show/osc-remote-control) (stage manager or higher). The usual place to do this is **Setup → Remote Control / OSC** on the show
 - Send chat messages
 - Integrate with external systems
 

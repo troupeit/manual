@@ -11,7 +11,7 @@ Build your show by adding acts and notes to the schedule.
 You can add any act which a member of your company has created. This is useful when people forget
 to submit acts to shows, or when you'd like to reuse an older act. 
 
-1. Click the "+ Add Act" button in the show's panel
+1. Click **Add act** on the show toolbar
 2. Search by stage name, tag, or all fields. 
 3. Enter a search term. The search will update as you type. 
 4. Click the name of the Act to add it to your show.
@@ -36,7 +36,7 @@ but does not add them to the show rundown.
 
 Marking an act as *Reject* will flag the act as rejected, and the submitted act will be removed from the list. 
 
-Alternatively, use the **Add Act** button in the show panel to search for any act in your company
+Alternatively, use **Add act** on the show toolbar to search for any act in your company
 
 ## Changing the Submitted Acts View
 
@@ -50,7 +50,7 @@ There are three view states, changing by clicking the top right button:
 
 Notes are non-performance items like intermissions or DJ sets. They have text and a duration.
 
-1. Click **Add Note**
+1. Click **Add note / break** on the show toolbar
 2. Enter the note text (e.g., "Intermission", "DJ Set - House Music")
 3. Set the duration
 4. Choose a color for visual distinction

@@ -8,17 +8,24 @@ Download all media files for a show in one package.
 
 ## How to Download
 
-1. Go to the show page
-2. Click **Download Assets** or the download button
-3. A ZIP file is prepared containing all music and media
-4. Download the ZIP file to your computer
+1. Open the show
+2. Open **Files → Download**
+3. On the download page, click **Download Show ZIP**
+
+**Files** stays disabled until the show has an act. Download is available to tech crew and above. The page shows how many acts and media files are in the show, and who last downloaded it.
+
+The same page has the QLab import script. See [QLab Integration](./qlab-integration).
+
+If the show or its acts change after the last download, the show page warns you and links to the activity for that show. Download again before you run.
 
 ## What's Included
 
 The download includes:
 - All music files attached to acts
-- Any video or image files
-- Files organized by act order
+- Video and image files
+- `metadata.tsv`, the cue list the QLab import reads
+
+Files are prefixed with the cue order (`01_`, `02_`, and so on). See [File Formats](../reference/file-formats).
 
 ## Use Cases
 

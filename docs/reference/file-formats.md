@@ -13,35 +13,32 @@ When you download a show from the Download page, you receive a ZIP file containi
 ### ZIP File Contents
 
 The downloaded ZIP file includes:
-- **metadata.tsv** - Tab-separated file containing cue information
-- **Audio files** - All music files for acts in your show
+- **metadata.tsv** — tab-separated cue list
+- **Audio files** — music attached to acts
+- **Video and image files** — other media attached to those acts
 
 ## File Naming Convention
 
-Audio files are named using the following format:
+Media files in the download are the sanitized original filename with a two-digit prefix and an underscore:
 
 ```
-[order]-[act_id]-[sanitized_act_name].[extension]
+01_original_filename.mp3
 ```
 
-For example: `01-1234-my_awesome_act.mp3`
-
-- **order** - Two-digit sequence number matching the show schedule (01, 02, 03, etc.)
-- **act_id** - Unique identifier for the act
-- **sanitized_act_name** - Act name with special characters removed and spaces replaced with underscores
-- **extension** - Original file extension (mp3, wav, etc.)
+The prefix is the order of that file in the export. The [QLab import](../running-a-show/qlab-integration) looks for that name next to `metadata.tsv`.
 
 ## metadata.tsv Format
 
-The `metadata.tsv` file is a tab-separated values file containing information about each cue in your show. Each row represents a cue with the following columns:
+`metadata.tsv` is a tab-separated cue list. There is no header row. Each row is one cue, in this column order:
 
 | Column | Description |
 |--------|-------------|
-| order | Cue sequence number |
-| act_id | Unique act identifier |
-| act_name | Display name for the act |
-| filename | Corresponding audio filename |
-| duration | Audio duration (if available) |
-| notes | Any cue notes from TroupeIT |
+| sequence | Show item order |
+| show_item_id | Id sent by QLab network cues and [OSC remote control](../running-a-show/osc-remote-control) |
+| type | `Audio`, `Video`, or `Memo` |
+| color | Cue color from TroupeIT, such as `red_bg` or `blue_bg` |
+| title | Cue title |
+| notes | Sound cue or note text. Line breaks are flattened to spaces |
+| filename | Media filename in this download. Empty for memos and acts with no file |
 
-This file is used by the [QLab integration](../running-a-show/qlab-integration) AppleScript to automatically create cues in QLab.
+The [QLab import](../running-a-show/qlab-integration) reads this file and refuses any other name.

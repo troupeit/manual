@@ -8,8 +8,10 @@ Live View is TroupeIT's real-time show management interface. It allows your enti
 
 ## Accessing Live View
 
-1. Go to the show page
-2. Click **Live View** or the "Go Live" button
+1. Open the show
+2. Click **Live view** on the toolbar
+
+**Live view** is shown to tech crew and above, once the show has at least one cue. QLab can move the current cue for you. See [OSC Remote Control](./osc-remote-control).
 
 ## Features
 

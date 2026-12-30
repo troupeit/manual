@@ -11,7 +11,7 @@ TroupeIT uses WebSocket connections to keep everyone in sync during your show.
 All connected users see changes instantly:
 
 - Changes to the schedule appear immediately for all users
-- Current cue position is shared across all devices
+- Current cue position is shared across all devices, including when [QLab sets it over OSC](./osc-remote-control)
 - Chat messages are delivered in real-time
 - Connection status shows who's currently viewing
 

@@ -14,6 +14,8 @@ Control which emails you receive:
 - Submission notifications
 - Company invitations
 
+Producers also get mail when someone [marks a show ready or clears it](/docs/shows/creating-shows#marking-a-show-ready). The subject is **Show ready:** or **Show ready cleared:** plus the show title. Turning off email notifications stops that mail. SMS settings do not.
+
 ## SMS Notifications
 
 SMS notifications require a phone number to be set in your profile.

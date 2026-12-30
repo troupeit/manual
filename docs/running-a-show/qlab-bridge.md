@@ -4,13 +4,15 @@ sidebar_position: 5
 
 # QLab Bridge
 
-The QLab Bridge is a lightweight Python script that keeps TroupeIT's web interface in sync with QLab during your show. When you fire a cue in QLab, the bridge automatically updates TroupeIT to display the current show's cue on the LiveView Page
+The QLab Bridge is a Python script on the booth Mac. QLab sends OSC to it over UDP, and the bridge updates TroupeIT so Live View shows the current cue.
+
+Most QLab 5 shows do not need it. Send cues straight to TroupeIT with [OSC Remote Control](./osc-remote-control). Keep the bridge for QLab 4, or when the booth cannot open an outbound TCP connection to `osc.troupeit.com` port 9000.
 
 ## How It Works
 
 ![QLab Bridge Architecture - QLab sends OSC messages to the Bridge, which makes HTTPS API calls to TroupeIT](/img/qlab-bridge-diagram.png)
 
-When you run a show in QLab with TroupeIT-imported cues, each "Go" sends an OSC message to the bridge. The bridge then calls the TroupeIT API to update which cue is currently playing, keeping the TroupeIT web interface in sync for all connected users.
+When you import with **Local bridge** selected, each network cue sends `/troupeit/cue` and the show item id to the bridge. The bridge then calls the TroupeIT API. That message has no remote-control token. The token is only for [direct OSC](./osc-remote-control).
 
 ## Requirements
 
@@ -75,17 +77,19 @@ When running, the bridge will:
 
 ### 1. Configure Network Patch
 
-In QLab Workspace Settings → Network:
-1. Add a new patch named "TroupeIT"
-2. Set destination to `127.0.0.1` (or the machine running the bridge)
-3. Set port to `9000`
-4. Set type to OSC
+The import script writes network cues for **Network Patch 1**. In QLab Workspace Settings → Network, set that patch to:
+
+1. Destination `127.0.0.1` (or the machine running the bridge)
+2. Port `9000`
+3. Type OSC, over UDP
+
+This is not the same patch as direct remote control. Direct OSC uses TCP to `osc.troupeit.com`.
 
 ### 2. Import Show from TroupeIT
 
 1. Download your show from TroupeIT (includes metadata.tsv)
-2. Run the import AppleScript in QLab (see [QLab Integration](./qlab-integration))
-3. When prompted, choose "Yes" to generate Network Cues
+2. Run the import AppleScript (see [QLab Integration](./qlab-integration))
+3. Choose **Yes** for network cues, then choose **Local bridge**
 
 Each imported cue will be a Group containing:
 - A Network Cue that sends the cue ID to the bridge

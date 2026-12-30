@@ -1,5 +1,5 @@
 ---
-sidebar_position: 5
+sidebar_position: 6
 ---
 
 # Exporting and Printing
@@ -16,10 +16,13 @@ Generate professional documents from your show schedule.
 
 ## How to Export
 
-1. Go to the show page
-2. Click **Export** or the export button
-3. Select your preferred format
-4. Download the generated file
+1. Open the show
+2. Open **Files**
+3. Choose **Export as PDF**, **Export as CSV**, **Export as XLS**, or **Simple List / MC Notes**
+
+**Files** is on the show toolbar. It stays visible and disabled until the show has an act. The tooltip says **Add an act to use files**.
+
+**Custom PDF...** lets you pick and reorder columns (MC intro, sound, lights, props/stage, cleanup, performer notes, personal notes, and company notes) before downloading.
 
 :::note Paid Feature
 PDF export requires a paid subscription.

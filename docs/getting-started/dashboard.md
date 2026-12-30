@@ -36,9 +36,13 @@ On **phones and small tablets**, **activity** moves below **Your Acts** so the m
 
 ## Events
 
-The **events** panel lets you filter by **All companies** or a single company. You’ll see **upcoming** and **prior** events in separate sections, with pagination when there are many.
+Click a company in the **Companies** list to filter events to that company. Its name and picture sit above **Next up**. If you belong to more than one company, **All Companies** clears the filter and that header. A single company is selected for you.
 
-Above the lists, **Next up** names the next event that is still happening, with its date and how soon it is. Cancelled events stay in the lists with a red **CANCELLED** badge, and **Next up** skips them.
+You’ll see **upcoming** and **prior** events in separate sections, with pagination when there are many.
+
+Above the lists, **Next up** names the next event that is still happening, with its date and how soon it is (**Today**, **Tomorrow**, or **In N days**). When the trial has 10 days or fewer left, that strip can also show the days remaining. Cancelled events stay in the lists with a red **CANCELLED** badge, and **Next up** skips them.
+
+An event card shows **SHOW READY** when every show on the card is [marked ready](/docs/shows/creating-shows#marking-a-show-ready), and **PARTIAL READY** when only some are. Cancelled events do not show those badges.
 
 Producers can edit an event from its card (pencil) or delete it (trash). Editing is where you [mark an event cancelled or put it back on](/docs/events/event-settings#cancelling-an-event).
 
@@ -48,7 +52,7 @@ Lists acts you own, with **Create act**, pagination, and links into each act.
 
 ## Activity
 
-Shows recent actions across your memberships (company-scoped where it applies). When someone cancels or uncancels an event, that line appears in the feed right away: they **have cancelled** or **have uncancelled** the event.
+Shows recent actions across your memberships (company-scoped where it applies). When someone cancels or uncancels an event, that line appears in the feed right away: they **have cancelled** or **have uncancelled** the event. Marking or clearing [show ready](/docs/shows/creating-shows#marking-a-show-ready) shows up the same way: they **marked the show ready** or **cleared show ready**.
 
 ## Chat
 

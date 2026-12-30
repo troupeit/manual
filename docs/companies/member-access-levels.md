@@ -10,8 +10,8 @@ TroupeIT uses a role-based system to control what members can do.
 
 | Level | Name | Capabilities |
 |-------|------|--------------|
-| 8 | **Producer** | Full access: create and cancel events, manage shows, invite members, edit company settings, edit any act |
-| 4 | **Stage Manager** | Manage shows: edit cue lists and show times, control live view, manage submissions |
+| 8 | **Producer** | Full access: create and cancel events, manage shows, mark a show ready, invite members, edit company settings, edit any act |
+| 4 | **Stage Manager** | Manage shows: edit cue lists and show times, control live view, issue an OSC remote-control token, manage submissions |
 | 2 | **Tech Crew** | View technical details, participate in shows, add company notes |
 | 0 | **Performer** | Create and manage own acts, submit to events, view schedules and submitted acts, write personal Live View notes |
 

@@ -10,8 +10,8 @@ Complete reference for what each role can do in TroupeIT.
 
 | Level | Role | Can Do |
 |-------|------|--------|
-| 8 | Producer | Everything: create and cancel events, edit shows, manage members, billing, edit any act in company |
-| 4 | Stage Manager | Manage shows: edit cue lists, advance cues in live view, manage submissions |
+| 8 | Producer | Everything: create and cancel events, edit shows, mark a show ready, manage members, billing, edit any act in company |
+| 4 | Stage Manager | Manage shows: edit cue lists, advance cues in live view, issue an OSC remote-control token, manage submissions |
 | 2 | Tech Crew | View show details, participate in live view, add notes |
 | 0 | Performer | Create own acts, submit to events, view schedules and the submission list, write personal Live View notes |
 
@@ -44,12 +44,14 @@ Complete reference for what each role can do in TroupeIT.
 - Control live view cue position
 - Manage submissions
 - Add show notes
+- Open **Setup → Remote Control / OSC** and create or revoke that show's token
 
 ### Producers (Level 8)
 
 - Create and delete events
 - Cancel an event, and put a cancelled event back on
 - Create and delete shows
+- Mark a show ready, and clear it. This emails other producers. Stage managers cannot do this
 - Invite and remove members
 - Change member access levels
 - Edit any act submitted to their events

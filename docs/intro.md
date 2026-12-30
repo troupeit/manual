@@ -20,12 +20,12 @@ TroupeIT is perfect for any event with multiple acts or performances, such as:
 ## Key Features
 
 - **Show management**: Build schedules and cue sheets with timing, technical notes, and media
-- **Live show tools**: Run the show with Live View and real-time collaboration
+- **Live show tools**: Run the show with Live View and real-time collaboration. QLab can move the current cue with [OSC remote control](./running-a-show/osc-remote-control)
 - **Acts**: Performers create acts with tech details; producers review submissions and add them to shows
 - **File library**: Upload, search, and organize audio, video, and images—per company and in your personal **Your Files** area
 - **Team chat**: Message in company, event, and show channels (and direct messages) from the dashboard
 - **Explore**: Discover public companies and productions
-- **Exports**: PDF cue sheets and running orders; **QLab** export for audio playback
+- **Exports**: PDF cue sheets and running orders; a **QLab** import that can keep Live View in sync
 - **Multi-venue events**: Separate shows for different stages, days, or time slots
 - **Account extras**: Dark / light theme, profile and security settings, optional billing history, and a short **dashboard tour** for new teams
 - **Custom forms** *(when enabled for your site)*: Application-style forms, submissions, and optional paid applications—see [Custom forms](./custom-forms/building-forms)

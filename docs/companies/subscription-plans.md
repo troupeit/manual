@@ -66,7 +66,7 @@ Choose the Annual plan to save the most compared to monthly billing.
 Payment is processed securely through Stripe. From the Billing page you can:
 
 - Subscribe to a plan
-- Update your payment method
+- Update the card on file. **Update Payment Method** is on the billing page for the company **owner**. If a payment fails, other members are asked to have the owner update the card
 - View billing history
 - Download invoices
 - Cancel or change your subscription
